@@ -1,0 +1,19 @@
+{
+  "name": "webvm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild app.js --bundle --minify --outfile=./out/app.min.js",
+    "dev": "esbuild app.js --bundle --watch --outfile=./out/app.dev.js",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "0.28.0",
+    "vitest": "4.1.7"
+  }
+}
